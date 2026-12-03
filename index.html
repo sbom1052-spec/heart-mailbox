@@ -1856,6 +1856,7 @@ input:focus,textarea:focus{outline:2px solid rgba(207,130,139,.22)!important;bor
     <p class="site-subtitle">마음속에만 담아두지 말고, 익명으로 솔직한 마음을 전해보세요 <span aria-hidden="true">♡</span></p>
   </header>
 
+  <div class="board-scroll-area">
   <section class="composer">
     <form id="confessionForm">
       <div class="composer-top">
@@ -1885,6 +1886,7 @@ input:focus,textarea:focus{outline:2px solid rgba(207,130,139,.22)!important;bor
     <span class="admin-status" id="adminStatus" aria-hidden="true"></span>
     <button class="admin-login-button" id="adminLoginButton" type="button">관리자 모드</button>
     <button class="admin-logout-button" id="adminLogoutButton" type="button" hidden>관리자 로그아웃</button>
+  </div>
   </div>
 </main>
 
@@ -3029,6 +3031,110 @@ input:focus, textarea:focus {
 .admin-login-button, .admin-logout-button { color: #28704a !important; }
 .footer { color: #b52f3b !important; }
 .status, .comment-status { color: #28704a !important; }
+</style>
+
+
+
+<style id="responsive-christmas-background-fit">
+/* 화면 해상도에 맞춰 배경 전체가 보이도록 조정: 이미지 비율 유지, 배경 고정 */
+html, body { min-height: 100%; }
+body {
+  position: relative !important;
+  isolation: isolate !important;
+  background-color: #edf3fb !important;
+  background-image: url("christmas_background.webp") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+  background-image: url("christmas_background.webp") !important;
+  background-position: center center !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+}
+@media (max-width: 768px) {
+  body {
+    background-position: center center !important;
+    background-size: cover !important;
+  }
+  body::before {
+    background-position: center center !important;
+    background-size: contain !important;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  body::before { background-size: auto 100vh !important; }
+}
+</style>
+
+
+<style id="final-transparent-fixed-heading-scroll">
+/* 게시판 카드 투명도 높임 */
+.composer, .post, .empty {
+  background: rgba(255,255,255,.38) !important;
+  border-color: rgba(255,255,255,.62) !important;
+  backdrop-filter: blur(3px) !important;
+  -webkit-backdrop-filter: blur(3px) !important;
+}
+/* 제목과 부제목은 상단에 고정, 작성창·게시글·댓글만 별도 스크롤 */
+html, body { height:100%; min-height:100%; overflow:hidden !important; }
+body { min-height:100dvh !important; }
+.page {
+  height:100vh !important; height:100dvh !important;
+  min-height:0 !important;
+  display:flex !important;
+  flex-direction:column !important;
+  overflow:hidden !important;
+  padding-bottom:0 !important;
+}
+.site-heading { flex:0 0 auto !important; }
+.board-scroll-area {
+  flex:1 1 auto !important;
+  min-height:0 !important;
+  overflow-y:auto !important;
+  overflow-x:hidden !important;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  padding:26px 2px 28px !important;
+  scrollbar-gutter:stable;
+}
+@media(max-width:700px) {
+  .page { width:calc(100% - 22px) !important; }
+  .site-heading { flex:0 0 auto !important; }
+  .board-scroll-area { padding:24px 2px 24px !important; }
+}
+</style>
+
+
+
+<style id="single-christmas-background-and-extra-transparency">
+/* 배경이 두 겹으로 겹쳐 보이는 현상 수정: body 배경 한 장만 사용 */
+body::before { content:none !important; display:none !important; background-image:none !important; }
+body {
+  background-image:url("christmas_background.webp") !important;
+  background-position:center center !important;
+  background-size:cover !important;
+  background-repeat:no-repeat !important;
+  background-attachment:fixed !important;
+}
+/* 카드와 입력칸을 더 투명하게 조정 */
+.composer, .post, .empty {
+  background:rgba(255,255,255,.22) !important;
+  border-color:rgba(255,255,255,.42) !important;
+  backdrop-filter:blur(1.5px) !important;
+  -webkit-backdrop-filter:blur(1.5px) !important;
+}
+#target, #postPassword, #content, .comment-form input {
+  background:rgba(255,255,255,.38) !important;
+}
+.comment-toggle { background:rgba(255,255,255,.24) !important; }
 </style>
 
 </body>
