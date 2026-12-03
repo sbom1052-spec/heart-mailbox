@@ -2931,5 +2931,105 @@ loadPosts();
 }
 </style>
 
+
+
+<style id="christmas-image-color-theme">
+/* 첨부한 겨울 크리스마스 이미지에 맞춘 색상 변경: 기존 레이아웃·크기·간격·기능 유지 */
+:root {
+  --pink: #bd5964;
+  --deep: #873542;
+  --ink: #34465d;
+  --line: rgba(155, 184, 211, .42);
+  --accent: #8daecb;
+  --accent-dark: #668bae;
+}
+body {
+  color: #34465d !important;
+  background: #edf3fb url("christmas_background.webp") center top / cover fixed no-repeat !important;
+}
+.site-kicker { color: #52677f !important; }
+.site-heading h1 { color: #a94452 !important; }
+.site-heading h1 > span:first-child { color: #873542 !important; }
+.heading-heart, .site-subtitle span { color: #bd5964 !important; }
+.site-subtitle { color: #52677f !important; }
+.composer {
+  background: rgba(255, 255, 255, .78) !important;
+  border-color: rgba(255, 255, 255, .94) !important;
+  box-shadow: 0 12px 32px rgba(75, 105, 139, .13) !important;
+}
+.composer::before {
+  color: #fff !important;
+  background: linear-gradient(135deg, #d66f78, #a83f4d) !important;
+  box-shadow: 0 5px 14px rgba(120, 54, 68, .18) !important;
+}
+.field-label { color: #536b85 !important; }
+.field-label:before { color: #bd5964 !important; }
+#target, #postPassword, #content, .comment-form input {
+  color: #34465d !important;
+  background: rgba(255, 255, 255, .78) !important;
+  border-color: rgba(133, 164, 194, .52) !important;
+  box-shadow: inset 0 1px 3px rgba(62, 91, 122, .04) !important;
+}
+::placeholder { color: #8798aa !important; }
+input:focus, textarea:focus {
+  outline-color: rgba(130, 169, 205, .28) !important;
+  border-color: #8daecb !important;
+}
+.submit {
+  background: linear-gradient(145deg, #d66f78, #a83f4d) !important;
+  box-shadow: 0 7px 16px rgba(120, 54, 68, .20) !important;
+  color: #fff !important;
+}
+.post, .empty {
+  background: rgba(255, 255, 255, .80) !important;
+  border-color: rgba(255, 255, 255, .94) !important;
+  box-shadow: 0 9px 25px rgba(75, 105, 139, .12) !important;
+}
+.heart-count {
+  background: rgba(248, 220, 222, .88) !important;
+  color: #b64e5c !important;
+  box-shadow: 0 5px 14px rgba(91, 113, 143, .12) !important;
+}
+.target-name { color: #70404a !important; }
+.post-content, .comment-content { color: #3e5067 !important; }
+.date, .comment-top { color: #8292a5 !important; }
+.comment-toggle {
+  color: #a34856 !important;
+  background: rgba(255, 255, 255, .45) !important;
+}
+.comment { border-bottom-color: rgba(137, 166, 195, .24) !important; }
+.comment-form button { background: #b95160 !important; color: #fff !important; }
+.delete-button, .admin-delete-button { color: #9b5964 !important; }
+.admin-login-button, .admin-logout-button { color: #71859b !important; }
+.footer { color: #a34c5b !important; }
+.status, .comment-status { color: #a34856 !important; }
+.comment-count { color: #7f91a5 !important; }
+</style>
+
+
+
+<style id="christmas-red-green-letter-colors">
+/* 크리스마스 레드·그린 글자색만 추가 조정: 배치·크기·기능·배경은 그대로 유지 */
+.site-kicker { color: #246b45 !important; }
+.site-heading h1 { color: #b52f3b !important; }
+.site-heading h1 > span:first-child { color: #17613d !important; }
+.heading-heart, .site-subtitle span { color: #c52f3d !important; }
+.site-subtitle { color: #286746 !important; }
+.composer::before { color: #fff !important; }
+.field-label { color: #246342 !important; }
+.field-label:before { color: #c33240 !important; }
+#target, #postPassword, #content, .comment-form input { color: #28583f !important; }
+::placeholder { color: #829889 !important; }
+.target-name { color: #b52f3b !important; }
+.post-content, .comment-content { color: #28583f !important; }
+.date, .comment-top { color: #66866f !important; }
+.comment-toggle { color: #b52f3b !important; }
+.comment-count { color: #28704a !important; }
+.delete-button, .admin-delete-button { color: #b52f3b !important; }
+.admin-login-button, .admin-logout-button { color: #28704a !important; }
+.footer { color: #b52f3b !important; }
+.status, .comment-status { color: #28704a !important; }
+</style>
+
 </body>
 </html>
